@@ -1,5 +1,7 @@
 # 国内企业怎么充值 ChatGPT？Plus / Pro / Business / Codex 对公与开票教程
 
+> 新下单请使用新的第三方推广入口；已付款的旧订单、退款和售后仍按原订单通知处理，不要把旧订单号填到新站。
+
 越来越多公司开始把 ChatGPT、Codex 用到日常工作中，例如：
 
 * 程序开发
@@ -16,7 +18,7 @@
 
 国内企业用户可以先通过爱续费查看当前可办理方案：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 ---
 
@@ -65,7 +67,7 @@ Plus 比较适合单个员工使用。
 
 当前 Plus 相关方案可以查看：
 
-**爱续费：https://cwx.aixufei.net**
+**爱续费：https://cwxaichong.com/**
 
 ---
 
@@ -110,7 +112,7 @@ AI 已成为主要工作工具
 
 企业方案入口：
 
-**爱续费：https://cwx.aixufei.net**
+**爱续费：https://cwxaichong.com/**
 
 ---
 
@@ -149,7 +151,7 @@ AI 已成为主要工作工具
 
 打开：
 
-**爱续费：https://cwx.aixufei.net**
+**爱续费：https://cwxaichong.com/**
 
 查看当前提供的：
 
@@ -196,7 +198,7 @@ AI 已成为主要工作工具
 
 Business 或 Codex Credits 等企业相关需求，可以先在爱续费页面查看：
 
-**爱续费：https://cwx.aixufei.net**
+**爱续费：https://cwxaichong.com/**
 
 ---
 
@@ -266,7 +268,7 @@ Codex 常见用途包括：
 
 入口：
 
-**爱续费：https://cwx.aixufei.net**
+**爱续费：https://cwxaichong.com/**
 
 ---
 
@@ -373,6 +375,6 @@ Codex 常见用途包括：
 
 如果需要国内支付、团队方案、Codex Credits、对公或发票，可以先查看：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 > 爱续费为第三方服务平台，并非 OpenAI 官方网站。具体套餐、价格、发票、对公支付、处理时间和售后规则，请以网站实时页面说明为准。
